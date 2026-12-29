@@ -21,7 +21,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/04/Retatrutide-40mg-RD-Only-X-2.png",
-    price: 204.75,
+    price: 199.75,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 45,
@@ -30,7 +30,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 204.75
+        price: 199.75
       }
     ]
   },
@@ -42,7 +42,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/04/68c153351d1a646053b66e98_Retatrutide-5MG-With-Pen-1-scaled.jpg",
-    price: 65,
+    price: 60,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 24,
@@ -51,7 +51,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 65
+        price: 60
       }
     ]
   },
@@ -63,7 +63,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/02/Alluvi-Glow-GHK-Cu-–-BPC-157-TB-500-70mg.png",
-    price: 58.49,
+    price: 53.49,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 11,
@@ -72,7 +72,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 58.49
+        price: 53.49
       }
     ]
   },
@@ -84,7 +84,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/02/Alluvi-NAD-1000mg.png",
-    price: 110.49,
+    price: 105.49,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 40,
@@ -93,7 +93,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 110.49
+        price: 105.49
       }
     ]
   },
@@ -105,7 +105,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/02/Alluvi-Tirzepatide-40mg.png",
-    price: 77.99,
+    price: 72.99,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 51,
@@ -114,7 +114,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 77.99
+        price: 72.99
       }
     ]
   },
@@ -126,7 +126,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/02/Retatrutide-40mg-RD-Only-alluvii-1536x1026-1.png",
-    price: 123.49,
+    price: 118.49,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 43,
@@ -135,7 +135,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 123.49
+        price: 118.49
       }
     ]
   },
@@ -147,7 +147,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/02/Alluvi-Tirzepatide-20mg.png",
-    price: 51.99,
+    price: 46.99,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 52,
@@ -156,7 +156,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 51.99
+        price: 46.99
       }
     ]
   },
@@ -168,7 +168,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://peptidelabuk.co.uk/wp-content/uploads/2026/02/Alluvi-Retatrutide-20mg-×2-Bundle.png",
-    price: 129.99,
+    price: 124.99,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 16,
@@ -177,7 +177,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 129.99
+        price: 124.99
       }
     ]
   },
@@ -189,7 +189,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Tirz-10-Red-1024x930.jpg",
-    price: 13,
+    price: 8,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 46,
@@ -198,12 +198,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 13
+        price: 8
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 58.5
+        price: 53.5
       }
     ]
   },
@@ -215,7 +215,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/TB500-Purple-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 17,
@@ -224,12 +224,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -241,7 +241,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Sema-Blue-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 33,
@@ -250,12 +250,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -267,7 +267,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/R10-Red-1024x930.jpg",
-    price: 19.5,
+    price: 14.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 14,
@@ -276,12 +276,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 19.5
+        price: 14.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 91
+        price: 86
       }
     ]
   },
@@ -293,7 +293,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/hCG-7000iu-Pink-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 29,
@@ -302,12 +302,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -319,7 +319,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/BPC5-Green-1-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 22,
@@ -328,12 +328,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -345,7 +345,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/hCG-14000iu-Light-Blue-1024x930.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 39,
@@ -354,12 +354,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -371,7 +371,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/BPC-157-10mg-purple-1024x930.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 29,
@@ -380,12 +380,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -397,7 +397,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Healing-6-6-White-1024x930.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 32,
@@ -406,12 +406,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -423,7 +423,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Tesa-10-Purple-1024x930.jpg",
-    price: 19.5,
+    price: 14.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 12,
@@ -432,12 +432,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 19.5
+        price: 14.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 91
+        price: 86
       }
     ]
   },
@@ -449,7 +449,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Cagri-Red-1024x930.jpg",
-    price: 22.1,
+    price: 17.1,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 13,
@@ -458,12 +458,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 22.1
+        price: 17.1
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 104
+        price: 99
       }
     ]
   },
@@ -475,7 +475,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Survo-1024x930.jpg",
-    price: 22.1,
+    price: 17.1,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 10,
@@ -484,12 +484,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 22.1
+        price: 17.1
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 104
+        price: 99
       }
     ]
   },
@@ -501,7 +501,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/IGF-1-LR3-Orange-1024x930.jpg",
-    price: 16.25,
+    price: 11.25,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 36,
@@ -510,12 +510,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 16.25
+        price: 11.25
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 74.75
+        price: 69.75
       }
     ]
   },
@@ -527,7 +527,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/PT-141-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 34,
@@ -536,12 +536,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -553,7 +553,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Ipamorelin-10mg-Pink-1024x930.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 21,
@@ -562,12 +562,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -579,7 +579,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Epitalon-Orange-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 22,
@@ -588,12 +588,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -605,7 +605,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/GLOW-White-1024x930.jpg",
-    price: 18.85,
+    price: 13.85,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 52,
@@ -614,12 +614,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 18.85
+        price: 13.85
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 87.75
+        price: 82.75
       }
     ]
   },
@@ -631,7 +631,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/CJC-IPA-Green-1024x930.jpg",
-    price: 16.25,
+    price: 11.25,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 54,
@@ -640,12 +640,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 16.25
+        price: 11.25
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 74.75
+        price: 69.75
       }
     ]
   },
@@ -657,7 +657,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Sermorelin-Green-1024x930.jpg",
-    price: 16.25,
+    price: 11.25,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 25,
@@ -666,12 +666,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 16.25
+        price: 11.25
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 74.75
+        price: 69.75
       }
     ]
   },
@@ -683,7 +683,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/TB-500-10mg-Pink-1024x930.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 56,
@@ -692,12 +692,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -709,7 +709,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/GHK-Cu-70mg-Green-1024x928.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 57,
@@ -718,12 +718,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -735,7 +735,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/MOTS-C-Pink-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 32,
@@ -744,12 +744,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -761,7 +761,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/SS-31-Green-1024x930.jpg",
-    price: 32.5,
+    price: 27.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 21,
@@ -770,12 +770,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 32.5
+        price: 27.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 156
+        price: 151
       }
     ]
   },
@@ -787,7 +787,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Semax-Grey-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 51,
@@ -796,12 +796,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -813,7 +813,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Reta-20-Purple-1024x930.jpg",
-    price: 32.5,
+    price: 27.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 43,
@@ -822,12 +822,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 32.5
+        price: 27.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 156
+        price: 151
       }
     ]
   },
@@ -839,7 +839,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/CJCNODAC10-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 11,
@@ -848,12 +848,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -865,7 +865,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Mazdutide-Red-color-1024x930.jpg",
-    price: 22.1,
+    price: 17.1,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 42,
@@ -874,12 +874,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 22.1
+        price: 17.1
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 104
+        price: 99
       }
     ]
   },
@@ -891,7 +891,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/TA1-Grey-1024x930.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 26,
@@ -900,12 +900,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -917,7 +917,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/KLOW-Grey-1024x929.jpg",
-    price: 22.1,
+    price: 17.1,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 22,
@@ -926,12 +926,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 22.1
+        price: 17.1
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 104
+        price: 99
       }
     ]
   },
@@ -943,7 +943,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/KPV-10-Blue-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 29,
@@ -952,12 +952,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -969,7 +969,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/SELANK-Mockup-1024x929.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 47,
@@ -978,12 +978,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -995,7 +995,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Glutathione-885x1024.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 29,
@@ -1004,12 +1004,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1036,7 +1036,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/L-Carnitine-Mockup-944x1024.jpg",
-    price: 15.6,
+    price: 10.6,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 45,
@@ -1045,12 +1045,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 15.6
+        price: 10.6
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 71.5
+        price: 66.5
       }
     ]
   },
@@ -1062,7 +1062,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/T30-Black-1024x930.jpg",
-    price: 32.5,
+    price: 27.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 51,
@@ -1071,12 +1071,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 32.5
+        price: 27.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 156
+        price: 151
       }
     ]
   },
@@ -1088,7 +1088,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/L-2-1-1024x1024.jpg",
-    price: 6.5,
+    price: 1.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 56,
@@ -1097,12 +1097,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 6.5
+        price: 1.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 26
+        price: 21
       }
     ]
   },
@@ -1114,7 +1114,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/LL-37-White-1024x929.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 46,
@@ -1123,12 +1123,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1140,7 +1140,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Kisspeptin-12.5mg-Purple-1024x929.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 30,
@@ -1149,12 +1149,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1166,7 +1166,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/5-Amino-Yellow-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 27,
@@ -1175,12 +1175,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -1192,7 +1192,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/5-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 35,
@@ -1201,12 +1201,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1218,7 +1218,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/6-1024x930.jpg",
-    price: 32.5,
+    price: 27.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 50,
@@ -1227,12 +1227,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 32.5
+        price: 27.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 156
+        price: 151
       }
     ]
   },
@@ -1244,7 +1244,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/3-1024x930.jpg",
-    price: 17.55,
+    price: 12.55,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 50,
@@ -1253,12 +1253,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 17.55
+        price: 12.55
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 81.25
+        price: 76.25
       }
     ]
   },
@@ -1270,7 +1270,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/7-1024x930.jpg",
-    price: 26,
+    price: 21,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 46,
@@ -1279,12 +1279,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 26
+        price: 21
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 123.5
+        price: 118.5
       }
     ]
   },
@@ -1296,7 +1296,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Cerebrolysin-Box-1024x618.jpg",
-    price: 27.3,
+    price: 22.3,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 57,
@@ -1305,12 +1305,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 27.3
+        price: 22.3
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 130
+        price: 125
       }
     ]
   },
@@ -1322,7 +1322,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/BPC-157-Arginate-1024x1024.jpg",
-    price: 32.5,
+    price: 27.5,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 31,
@@ -1331,12 +1331,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 32.5
+        price: 27.5
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 156
+        price: 151
       }
     ]
   },
@@ -1348,7 +1348,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/4-1024x930.jpg",
-    price: 13,
+    price: 8,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 26,
@@ -1357,12 +1357,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 13
+        price: 8
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 58.5
+        price: 53.5
       }
     ]
   },
@@ -1374,7 +1374,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/8-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 51,
@@ -1383,12 +1383,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1400,7 +1400,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/9-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 10,
@@ -1409,12 +1409,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1441,7 +1441,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/10-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 22,
@@ -1450,12 +1450,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1467,7 +1467,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Tirz-60-Blue-1024x930.jpg",
-    price: 49.4,
+    price: 44.4,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 28,
@@ -1476,12 +1476,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 49.4
+        price: 44.4
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 240.5
+        price: 235.5
       }
     ]
   },
@@ -1493,7 +1493,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/AOD-Purple-1024x930.jpg",
-    price: 8.45,
+    price: 3.45,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 53,
@@ -1502,12 +1502,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 8.45
+        price: 3.45
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 35.75
+        price: 30.75
       }
     ]
   },
@@ -1519,7 +1519,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/ARA-290-Purple-1024x930.jpg",
-    price: 11.05,
+    price: 6.05,
     mg: "1x Vial",
     rating: 4.9,
     reviewsCount: 35,
@@ -1528,12 +1528,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1v",
         mg: "1x Vial",
-        price: 11.05
+        price: 6.05
       },
       {
         id: "5v",
         mg: "5x Vials",
-        price: 48.75
+        price: 43.75
       }
     ]
   },
@@ -1545,7 +1545,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/Mockup-12-scaled.jpg",
-    price: 13,
+    price: 8,
     mg: "1x 30mL Bottle",
     rating: 4.9,
     reviewsCount: 39,
@@ -1554,12 +1554,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "1b",
         mg: "1x 30mL Bottle",
-        price: 13
+        price: 8
       },
       {
         id: "5b",
         mg: "5x 30mL Bottles",
-        price: 58.5
+        price: 53.5
       }
     ]
   },
@@ -1571,7 +1571,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/HGH-Kit-White@0.5x-600x600.webp",
-    price: 107.25,
+    price: 102.25,
     mg: "1x Kit (110iu)",
     rating: 4.9,
     reviewsCount: 50,
@@ -1580,7 +1580,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "1k",
         mg: "1x Kit (110iu)",
-        price: 107.25
+        price: 102.25
       }
     ]
   },
@@ -1592,7 +1592,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://growthguys.is/wp-content/uploads/HGH-Kit-Purple@0.5x-600x600.webp",
-    price: 273,
+    price: 268,
     mg: "1x Kit (420iu)",
     rating: 4.9,
     reviewsCount: 34,
@@ -1601,7 +1601,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "1k",
         mg: "1x Kit (420iu)",
-        price: 273
+        price: 268
       }
     ]
   },
@@ -1613,7 +1613,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/68d67d2e7b1d280bcbfa08e8_40mg-bundle-scaled-1-1.jpg",
-    price: 107.25,
+    price: 102.25,
     mg: "20mg",
     rating: 4.9,
     reviewsCount: 40,
@@ -1622,12 +1622,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "20mg",
-        price: 107.25
+        price: 102.25
       },
       {
         id: "var_1",
         mg: "40mg",
-        price: 165.75
+        price: 160.75
       }
     ]
   },
@@ -1639,7 +1639,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/Retatrutide-20MG-With-Pen-1-scaled-1-2.jpg",
-    price: 107.25,
+    price: 102.25,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 15,
@@ -1648,7 +1648,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 107.25
+        price: 102.25
       }
     ]
   },
@@ -1660,7 +1660,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/Tirzepatide-40mg-3.jpg",
-    price: 94.25,
+    price: 89.25,
     mg: "20mg",
     rating: 4.9,
     reviewsCount: 44,
@@ -1669,12 +1669,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "20mg",
-        price: 94.25
+        price: 89.25
       },
       {
         id: "var_1",
         mg: "40mg",
-        price: 136.5
+        price: 131.5
       }
     ]
   },
@@ -1686,7 +1686,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/BPC157-TB500-1.png",
-    price: 100.75,
+    price: 95.75,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 28,
@@ -1695,7 +1695,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 100.75
+        price: 95.75
       }
     ]
   },
@@ -1707,7 +1707,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/all-Glow-1-6.jpg",
-    price: 87.75,
+    price: 82.75,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 23,
@@ -1716,7 +1716,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 87.75
+        price: 82.75
       }
     ]
   },
@@ -1728,7 +1728,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/photoroom_20250912_085922-6.webp",
-    price: 120.25,
+    price: 115.25,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 35,
@@ -1737,7 +1737,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 120.25
+        price: 115.25
       }
     ]
   },
@@ -1749,7 +1749,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/photoroom_20250912_085922-6.webp",
-    price: 178.75,
+    price: 173.75,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 32,
@@ -1758,7 +1758,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 178.75
+        price: 173.75
       }
     ]
   },
@@ -1770,7 +1770,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/imgi_63_432a04a3-7674-4228-8d42-aceb7e86773d_2-1-4.jpg",
-    price: 178.75,
+    price: 173.75,
     mg: "1 Item",
     rating: 4.9,
     reviewsCount: 10,
@@ -1779,7 +1779,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "1 Item",
-        price: 178.75
+        price: 173.75
       }
     ]
   },
@@ -1791,7 +1791,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/f9b58e30-5744-4165-8cbb-949d40b1fc5f.jpeg",
-    price: 94.25,
+    price: 89.25,
     mg: "5mg",
     rating: 4.9,
     reviewsCount: 53,
@@ -1800,12 +1800,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "5mg",
-        price: 94.25
+        price: 89.25
       },
       {
         id: "var_1",
         mg: "10mg",
-        price: 136.5
+        price: 131.5
       }
     ]
   },
@@ -1817,7 +1817,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/revion-pens-shadows.zip-4-1024x1024-1-7.webp",
-    price: 107.25,
+    price: 102.25,
     mg: "30mg",
     rating: 4.9,
     reviewsCount: 31,
@@ -1826,17 +1826,17 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "30mg",
-        price: 107.25
+        price: 102.25
       },
       {
         id: "var_1",
         mg: "60mg",
-        price: 136.5
+        price: 131.5
       },
       {
         id: "var_2",
         mg: "90mg",
-        price: 188.5
+        price: 183.5
       }
     ]
   },
@@ -1848,7 +1848,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://alluvipharmacy.co.uk/wp-content/uploads/2026/02/R-40mg_2_1024x1024-1-1.webp",
-    price: 100.75,
+    price: 95.75,
     mg: "20mg",
     rating: 4.9,
     reviewsCount: 20,
@@ -1857,12 +1857,12 @@ export const PRODUCTS: Product[] = [
       {
         id: "var_0",
         mg: "20mg",
-        price: 100.75
+        price: 95.75
       },
       {
         id: "var_1",
         mg: "40mg",
-        price: 178.75
+        price: 173.75
       }
     ]
   },
@@ -1874,7 +1874,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://reta-lab.co.uk/mounjaro-pen.jpg",
-    price: 126,
+    price: 121,
     mg: "2.5mg KwikPen (Starter)",
     rating: 4.9,
     reviewsCount: 40,
@@ -1883,32 +1883,32 @@ export const PRODUCTS: Product[] = [
       {
         id: "mj_2.5",
         mg: "2.5mg KwikPen (Starter)",
-        price: 126
+        price: 121
       },
       {
         id: "mj_5.0",
         mg: "5mg KwikPen",
-        price: 132.99
+        price: 127.99
       },
       {
         id: "mj_7.5",
         mg: "7.5mg KwikPen",
-        price: 174.99
+        price: 169.99
       },
       {
         id: "mj_10.0",
         mg: "10mg KwikPen",
-        price: 195.99
+        price: 190.99
       },
       {
         id: "mj_12.5",
         mg: "12.5mg KwikPen",
-        price: 209.99
+        price: 204.99
       },
       {
         id: "mj_15.0",
         mg: "15mg KwikPen (Max)",
-        price: 217
+        price: 212
       }
     ]
   },
@@ -1920,7 +1920,7 @@ export const PRODUCTS: Product[] = [
     cas: "N/A",
     purity: "99%+",
     img: "https://reta-lab.co.uk/ozempic-pen.jpg",
-    price: 191.75,
+    price: 186.75,
     mg: "0.25mg Dose Pen (1 Pen)",
     rating: 4.9,
     reviewsCount: 35,
@@ -1929,42 +1929,42 @@ export const PRODUCTS: Product[] = [
       {
         id: "oz_0.25_1",
         mg: "0.25mg Dose Pen (1 Pen)",
-        price: 191.75
+        price: 186.75
       },
       {
         id: "oz_0.25_2",
         mg: "0.25mg Dose Pen (2 Pens)",
-        price: 356.85
+        price: 351.85
       },
       {
         id: "oz_0.50_1",
         mg: "0.5mg Dose Pen (1 Pen)",
-        price: 191.75
+        price: 186.75
       },
       {
         id: "oz_0.50_2",
         mg: "0.5mg Dose Pen (2 Pens)",
-        price: 356.85
+        price: 351.85
       },
       {
         id: "oz_1.00_1",
         mg: "1.0mg Dose Pen (1 Pen)",
-        price: 214.44
+        price: 209.44
       },
       {
         id: "oz_1.00_2",
         mg: "1.0mg Dose Pen (2 Pens)",
-        price: 402.35
+        price: 397.35
       },
       {
         id: "oz_2.00_1",
         mg: "2.0mg Dose Pen (1 Pen)",
-        price: 279.36
+        price: 274.36
       },
       {
         id: "oz_2.00_2",
         mg: "2.0mg Dose Pen (2 Pens)",
-        price: 519.35
+        price: 514.35
       }
     ]
   }
