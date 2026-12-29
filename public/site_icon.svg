@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <!-- Teal Gradient -->
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <!-- Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <!-- Drop Shadow for elevation -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <!-- Outer Hexagonal outline (Molecular grid representation) -->
+    <polygon
+      points="50,6 88,28 88,72 50,94 12,72 12,28"
+      stroke="url(#tealGrad)"
+      stroke-width="3"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      opacity="0.25"
+    />
+
+    <!-- Inner stylized Peptide Hexagon ring -->
+    <polygon
+      points="50,15 80,32 80,68 50,85 20,68 20,32"
+      stroke="url(#tealGrad)"
+      stroke-width="5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Elegant Gold Helix / Interlocking Letter "A" path -->
+    <path
+      d="M25 55 L50 35 L75 55"
+      stroke="url(#goldGrad)"
+      stroke-width="5.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    
+    <!-- Central peptide binding cross link -->
+    <line
+      x1="50"
+      y1="15"
+      x2="50"
+      y2="85"
+      stroke="url(#goldGrad)"
+      stroke-width="3.5"
+      stroke-dasharray="5 5"
+      stroke-linecap="round"
+    />
+
+    <!-- Molecular node bindings (Spheres) -->
+    <!-- Gold Node Top -->
+    <circle cx="50" cy="15" r="5.5" fill="url(#goldGrad)" stroke="#ffffff" stroke-width="1.5" />
+    <!-- Gold Node Bottom -->
+    <circle cx="50" cy="85" r="5.5" fill="url(#goldGrad)" stroke="#ffffff" stroke-width="1.5" />
+    
+    <!-- Teal Node Top Right -->
+    <circle cx="80" cy="32" r="5" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1.5" />
+    <!-- Teal Node Bottom Right -->
+    <circle cx="80" cy="68" r="5" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1.5" />
+    
+    <!-- Teal Node Top Left -->
+    <circle cx="20" cy="32" r="5" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1.5" />
+    <!-- Teal Node Bottom Left -->
+    <circle cx="20" cy="68" r="5" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1.5" />
+
+    <!-- Central High-Purity Core Node (Active Compound) -->
+    <circle cx="50" cy="50" r="7.5" fill="url(#goldGrad)" stroke="url(#tealGrad)" stroke-width="2.5" />
+  </g>
+</svg>

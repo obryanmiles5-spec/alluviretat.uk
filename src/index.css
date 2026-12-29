@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-spin-slow: spin 10s linear infinite;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Overriding Tailwind v4's teal color palette with Alluvi's premium purple/lavender tones */
+  --color-teal-50: #FAF5FF;
+  --color-teal-100: #F3E8FF;
+  --color-teal-200: #E9D5FF;
+  --color-teal-300: #D8B4FE;
+  --color-teal-400: #C084FC;
+  --color-teal-500: #A855F7;
+  --color-teal-600: #7C3AED;
+  --color-teal-700: #6D28D9;
+  --color-teal-750: #5B21B6;
+  --color-teal-800: #4C1D95;
+  --color-teal-900: #3B0764;
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+body {
+  font-family: var(--font-inter), 'Inter', sans-serif;
+}
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom scrollbars for sidebars and text areas */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.2);
+}
+
+/* Accent variables matching the Alluvi brand design specs */
+:root {
+  --color-cobalt: #7C3AED; /* Deep premium purple */
+  --color-paper: #FAF8FF;  /* Soft lavender off-white background */
+  --color-bone: #FFFFFF;   /* Card backgrounds */
+  --color-ice: #F3E8FF;    /* Lavender tint */
+  --color-ink: #110C24;    /* Deep purple-black text */
+  --color-graphite: #4A4556; /* Lavender slate secondary text */
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #4A4556;
+  background-color: #FAF8FF;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Seamless theme overrides for Alluvi style */
+.bg-white, .bg-paper, .bg-white\/80, .bg-white\/95, .bg-white\/90 {
+  background-color: #FFFFFF !important;
+  color: #110C24 !important;
+}
+
+.bg-bone, .bg-bone\/20, .bg-bone\/25, .bg-bone\/35, .bg-bone\/45, .bg-bone\/50, .bg-bone\/60, .bg-slate-50 {
+  background-color: #FAF8FF !important;
+}
+
+.bg-ice, .bg-ice\/40, .bg-ice\/45, .bg-ice\/60, .bg-ice\/65, .bg-cobalt\/\[0\.01\], .bg-cobalt\/\[0\.02\], .bg-cobalt\/\[0\.03\] {
+  background-color: #F3E8FF !important;
+  color: #7C3AED !important;
+}
+
+.border-slate-100, .border-slate-150, .border-slate-200, .border-slate-300, .border-border, .hairline {
+  border-color: #F3E8FF !important;
+}
+
+.border-cobalt, .border-cobalt\/20, .border-cobalt\/35 {
+  border-color: rgba(124, 58, 237, 0.3) !important;
+}
+
+.text-ink, .text-gray-900, .text-slate-900 {
+  color: #110C24 !important;
+}
+
+.text-graphite, .text-slate-600, .text-slate-700, .text-slate-800, .text-gray-700, .text-gray-800 {
+  color: #4A4556 !important;
+}
+
+.text-graphite\/40, .text-graphite\/50, .text-graphite\/55, .text-graphite\/60, .text-graphite\/70, .text-slate-400, .text-gray-400 {
+  color: #94A3B8 !important;
+}
+
+.text-cobalt {
+  color: #7C3AED !important;
+}
+
+/* Standard selection colors */
+::selection {
+  background-color: #7C3AED;
+  color: #FFFFFF;
+}
+
+/* Standardize layout elements with thin borders and soft Alluvi shadows */
+.shadow-sm, .shadow, .shadow-md, .shadow-lg, .shadow-xl, .shadow-2xl {
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.05) !important;
+}
+
+/* Clinic style inputs */
+input[type="text"], input[type="email"], select, textarea {
+  background-color: #FFFFFF !important;
+  border-color: #DDD6FE !important;
+  color: #110C24 !important;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, select:focus, textarea:focus {
+  border-color: #7C3AED !important;
+  --tw-ring-color: #7C3AED !important;
+}

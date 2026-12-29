@@ -1,0 +1,6 @@
+{
+  "name": "UKPeptides Replica & Lab Tools",
+  "description": "A high-fidelity interactive replica of UKPeptides, featuring an interactive product catalog, a custom kit builder, a peptide reconstitution calculator, and a fully functional shopping cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
